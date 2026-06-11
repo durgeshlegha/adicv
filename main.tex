@@ -1,1 +1,111 @@
+%-------------------------------------------------------------------------------
+% Aditya Kumar Rai — CV
+% Tailored for: Sales Solutions Specialist, Sales — FedEx (Mumbai)
+% Single-page, ATS-friendly layout. Compile with pdfLaTeX.
+%-------------------------------------------------------------------------------
+\documentclass[10pt,a4paper]{article}
 
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}            % clean, professional serif
+\usepackage[a4paper,margin=1.2cm,top=0.75cm,bottom=0.75cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+
+\definecolor{accent}{HTML}{1A2B4C}   % deep navy
+\definecolor{rulecol}{HTML}{4D648D}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{0.96}
+\setlist[itemize]{leftmargin=1.15em, itemsep=0.8pt, parsep=0pt, topsep=1.5pt, label=\textbullet}
+
+% Section heading style
+\titleformat{\section}{\large\bfseries\color{accent}\scshape}{}{0em}{}[\vspace{-6pt}{\color{rulecol}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{4.5pt}{3pt}
+
+% Entry: {Role/Title}{Dates}{Organisation}{Location}
+\newcommand{\entry}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\
+  \textit{#3} \hfill \textit{#4}\vspace{1pt}}
+
+\begin{document}
+
+%----------------------- HEADER -----------------------
+\begin{center}
+  {\LARGE\bfseries\color{accent} ADITYA KUMAR RAI}\\[3pt]
+  {\color{rulecol}\rule{\textwidth}{0.5pt}}\\[3pt]
+  Supply Chain Solutions \& Operations Analytics \textbar{} B.Tech, Rail Engineering\\[2pt]
+  +91-9330349583 \;\textbar\; \href{mailto:aditya.rai_btech22@gsv.ac.in}{aditya.rai\_btech22@gsv.ac.in} \;\textbar\; Open to relocation (Mumbai)
+\end{center}
+\vspace{-4pt}
+
+%----------------------- SUMMARY -----------------------
+\section{Profile}
+Analytical engineering professional with hands-on experience in express logistics operations at \textbf{FedEx} and data-driven projects across India's leading rail-transport organisations (CRIS, RDSO, BLW). Delivered process-improvement analysis and dashboards spanning \textbf{1.9M+ records}, contributing to a \textbf{40\% reduction in non-conformance cases}. Combines supply chain business acumen, structured project coordination, and strong presentation skills to design solutions that drive operational excellence and business growth.
+
+%----------------------- CORE COMPETENCIES -----------------------
+\section{Core Competencies}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+Supply Chain Mapping \& Design & Process Improvement \& BOT/RPA & Project Coordination \& Delivery\\
+Logistics, Hub \& Gateway Operations & Data Analysis \& KPI Dashboarding & Cross-Functional Collaboration\\
+Business Planning \& Strategy & Stakeholder \& Vendor Management & Presentations \& Communication\\
+\end{tabularx}
+
+%----------------------- EXPERIENCE -----------------------
+\section{Experience}
+
+\entry{Operations Intern}{Jan 2026 -- Present}{FedEx Express}{New Delhi, India}
+\begin{itemize}
+  \item Analysed BOT (robotic process automation) systems and CP~Match workflows to identify process-improvement opportunities; recommendations were adopted into the optimisation pipeline, contributing to a \textbf{40\% reduction in NCP (non-conformance) cases} and measurable gains in operational efficiency.
+  \item Designed and deployed multiple operational dashboards analysing \textbf{576,000+ data points} to surface bottlenecks, monitor performance gaps, and improve process accuracy and turnaround time.
+  \item Mapped end-to-end shipment flows across \textbf{gateway and hub operations}; worked cross-functionally with operations and admin teams on \textbf{billing, CP matching, duty reconciliation, and shipment amendments}, ensuring accuracy in high-volume, detail-critical processes.
+\end{itemize}
+
+\entry{Data Analytics Intern}{Jun 2025 -- Jul 2025}{CRIS -- Centre for Railway Information Systems, Ministry of Railways}{New Delhi, India}
+\begin{itemize}
+  \item Processed and analysed \textbf{1.36 million} rolling-stock defect records; delivered actionable insights to the Coaching Maintenance (CMM) team, improving maintenance scheduling and asset availability.
+  \item Built interactive \textbf{Power BI dashboards} to visualise defect trends and support data-driven maintenance planning for Indian Railways.
+\end{itemize}
+
+\entry{Engineering Intern}{Jun 2024 -- Jul 2024}{RDSO -- Research Design \& Standards Organisation}{Lucknow, India}
+\begin{itemize}
+  \item Studied \textbf{Kavach} (Train Collision Avoidance System), wagon systems, and wheel mechanisms; reviewed \textbf{vendor management and standardisation processes} across departments, gaining exposure to rail-freight safety and procurement workflows.
+\end{itemize}
+
+\entry{Engineering Intern}{Jun 2023 -- Jul 2023}{BLW -- Banaras Locomotive Works}{Varanasi, India}
+\begin{itemize}
+  \item Analysed locomotive technologies including \textbf{SCADA, DPWCS, and EOTT} used for real-time monitoring, operational control, and train-safety enhancement in large-scale manufacturing operations.
+\end{itemize}
+
+%----------------------- PROJECTS -----------------------
+\section{Key Projects}
+\begin{itemize}
+  \item \textbf{Battery Health Prediction using Machine Learning:} Built a high-accuracy predictive model in Python through data preprocessing, feature engineering, and model evaluation --- advanced analytical and numerical problem-solving.
+  \item \textbf{Railway Coach Defect Analysis (Power BI):} Interactive dashboards analysing Indian Railways maintenance data; identified defect trends and delivered recommendations improving operational efficiency.
+\end{itemize}
+
+%----------------------- SKILLS -----------------------
+\section{Technical Skills}
+\textbf{Analytics \& BI:} Power BI, Advanced Excel, Python, MySQL, Dashboard Development, Data Modelling\\
+\textbf{Tools:} MS Office Suite, MATLAB, AutoCAD, LTSpice\\
+\textbf{Methods:} Process Mapping, Root-Cause Analysis, KPI Design, Automation/BOT Workflow Analysis
+
+%----------------------- EDUCATION -----------------------
+\section{Education}
+\entry{B.Tech, Electronics \& Communication Engineering (Rail Engineering)}{2022 -- 2026}{Gati Shakti Vishwavidyalaya (Ministry of Railways) --- India's first transport \& logistics university}{Vadodara, India}\\
+CGPA: 8.04/10 \;\textbar\; Coursework spanning rail transportation systems, logistics, and engineering analytics
+
+%----------------------- LEADERSHIP & ACHIEVEMENTS -----------------------
+\section{Leadership \& Achievements}
+\begin{itemize}
+  \item \textbf{Overall Coordinator, Epitome (University Techfest):} Led a 30-member core team and 100+ volunteers; owned planning, vendor coordination, budgeting, and stakeholder management for the flagship event.
+  \item \textbf{Top Presenter, Sustainability Conclave (DPIIT, Govt.\ of India):} Recognised for persuasively communicating complex solutions to senior stakeholders.
+  \item \textbf{Smart India Hackathon} (qualified college round); winner of multiple inter-college technical and business competitions; Team Captain \& Gold Medalist, Intra-University Table Tennis Tournament.
+\end{itemize}
+
+\end{document}
